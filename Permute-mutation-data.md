@@ -1,0 +1,1 @@
+The weighted exclusivity test requires per gene, per patient/sample mutation probabilities as input. We estimate these probabilities directly from permutations of the mutation matrix _A_ where we fix both the row sums (i.e. gene mutation frequencies) and column sums (i.e. patient mutation frequencies).
