@@ -1,0 +1,1 @@
+Given permuted matrices, `compute_mutation_probabilities.py` generates the per gene, per patient/sample mutation probabilities.
