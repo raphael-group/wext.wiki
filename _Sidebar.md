@@ -1,3 +1,3 @@
-[Home](https://github.com/raphael-group/weighted-exclusivity-test/wiki)
+[**Home**](https://github.com/raphael-group/weighted-exclusivity-test/wiki)
 
-[Code documentation](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Code-documentation)
+[**Code documentation**](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Code-documentation)
