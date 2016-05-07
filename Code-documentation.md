@@ -2,10 +2,10 @@
 
 Follow the links below to view documentation on each of the scripts for running the weighted exclusivity test.
 
-* [Process mutations](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Process-mutations)
-* [Permute mutation data](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Permute-mutation-data)
-* [Compute mutation probabilities](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-mutation-probabilities)
-* [Compute exclusivity](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-exclusivity)
+* [Process mutations (`process_mutations.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Process-mutations)
+* [Permute mutation data (`permute_matrix.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Permute-mutation-data)
+* [Compute mutation probabilities (`compute_mutation_probabilities.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-mutation-probabilities)
+* [Compute exclusivity (`compute_exclusivity.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-exclusivity)
 
 ### API for weighted test ###
 
@@ -67,4 +67,4 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
 
 
 ***
-_Last modified: 2:54 PM Saturday, May 7, 2016 (EDT)_
+_Last modified: 2:55 PM Saturday, May 7, 2016 (EDT)_
