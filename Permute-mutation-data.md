@@ -11,3 +11,6 @@ The weighted exclusivity test requires per gene, per patient/sample mutation pro
 | -r/--birewirer_script     | False                   | Path to R script that will call BiRewire.                   |
 | -h/--help                 | False                   | Display usage instructions.                                 |
 | -v/--verbose              | False (0)               | Choices: 0, 1, 2, 3, 4, 5. Higher values correspond to more verbose output. |
+
+***
+_Last modified: 12:40 PM Saturday, May 7, 2016 (EDT)_
