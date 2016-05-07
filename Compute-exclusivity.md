@@ -1,4 +1,4 @@
-We compute the exclusivity sets _M_ of genes given the processed mutation data and mutation probabilities using `compute_exclusivity.py`, which enumerates sets of a certain size `k`.
+We compute the exclusivity sets _M_ of genes given the processed mutation data and mutation probabilities using `compute_exclusivity.py`. The script enumerates sets of a certain size _k_ and computes their _p_-values, runtimes, and FDR.
 
 ### Arguments ###
 
