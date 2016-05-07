@@ -1,3 +1,5 @@
+We use the `process_mutations.py` script to convert and filter the SNVs in a MAF file into JSON format. We detail the arguments and file formats below.
+
 ### Arguments ###
 
 | **Argument**                       | **Required (Default)**                             | **Description**                                   | 
