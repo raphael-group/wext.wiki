@@ -11,3 +11,6 @@ Given permuted matrices, `compute_mutation_probabilities.py` generates the per g
 | -nc/--num_cores        | False (1)               |  Number of cores to utlilize using [`multiprocessing`](https://docs.python.org/2/library/multiprocessing.html). |
 | -h/--help              | False                   | Display usage instructions.                                          |
 | -v/--verbose           | False (0)               | Choices: 0, 1, 2, 3, 4, 5. Higher values correspond to more verbose output. |
+
+***
+_Last modified: 12:41 PM Saturday, May 7, 2016 (EDT)_
