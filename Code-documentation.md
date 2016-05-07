@@ -7,7 +7,7 @@ Follow the links below to view documentation on each of the scripts for running 
 * [Compute mutation probabilities (`compute_mutation_probabilities.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-mutation-probabilities)
 * [Compute exclusivity (`compute_exclusivity.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-exclusivity)
 
-### API for weighted test ###
+### API for exclusivity tests ###
 
 We strive to make it easy to compute the weighted (WExT) or unweighted (CoMEt) test in your own Python scripts. We provide documentation of the interface for computing the weighted or unweighted test, as well as an example, below.
 
@@ -67,4 +67,4 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
 
 
 ***
-_Last modified: 2:55 PM Saturday, May 7, 2016 (EDT)_
+_Last modified: 2:56 PM Saturday, May 7, 2016 (EDT)_
