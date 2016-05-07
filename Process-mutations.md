@@ -18,3 +18,7 @@ We use the `process_mutations.py` script to convert and filter the SNVs in a MAF
 
 * **MAF file**. File in mutation annotation format. See the [Mutation Annotation Format Specification](https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+(MAF)+Specification) for details, including the sets of allowed variant classes, variant types, and validation statuses.
 * **Hypermutators file**. Text file listing of samples/patients classified as hypermutators. One patient/sample per line.
+
+
+***
+_Last modified: 12:40 PM Saturday, May 7, 2016 (EDT)_
