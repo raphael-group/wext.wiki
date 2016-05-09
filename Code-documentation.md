@@ -15,7 +15,7 @@ We strive to make it easy to compute the weighted (WExT) or unweighted (CoMEt) t
 
 The `weighted_test` computes the saddlepoint approximation or the exact _p_-value of WExT.
 
-    weighted_test(t, x, p, method=EXACT, tail=ONE_GREATER, check=True, verbose=0)
+    weighted_test(t, x, p, method=EXACT, verbose=0)
 
 | **Parameter** | **Required (Default)**  | **Description**                                           | 
 | ------------- | ----------------------- | --------------------------------------------------------- |
@@ -23,8 +23,6 @@ The `weighted_test` computes the saddlepoint approximation or the exact _p_-valu
 | x             | True                    | List of length _k_ number of mutated samples per gene.    |
 | p             | True                    | _k_ nested lists of length _N_ with the per gene, per patient mutation probabilities. |
 | method        | False (`EXACT`)         | The method (`EXACT` or `SADDLEPOINT`) used to compute the _p_-value. |
-| tail          | False (`ONE_GREATER`)   | The tail (currently only `ONE_GREATER` is implemented) used to compute the _p_-value. |
-| check         | False (`True`)          | Flag whether to verify the given inputs.                 |
 | verbose       | False (`0`)             | Flag verbose output.                                     |
 
 #### Unweighted test (CoMEt) ####
@@ -39,7 +37,6 @@ The `unweighted_test` computes the saddlepoint approximation or the exact _p_-va
 | x             | True                    | List of length _k_ number of mutated samples per gene.               |
 | tbl           | True                    | List representing a flattened contingency table.                     |
 | method        | False (`EXACT`)         | The method (`EXACT` or `SADDLEPOINT`) used to compute the _p_-value. |
-| tail          | False (`ONE_GREATER`)   | The tail (currently only `ONE_GREATER` is implemented) used to compute the _p_-value. |
 | verbose       | False (`0`)             | Flag verbose output.                                                 |
 
 #### Example ####
@@ -67,4 +64,4 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
 
 
 ***
-_Last modified: 2:56 PM Saturday, May 7, 2016 (EDT)_
+_Last modified: 11:16 AM Saturday, May 7, 2016 (EDT)_
