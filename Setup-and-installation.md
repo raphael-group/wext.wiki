@@ -5,11 +5,17 @@ Here we provide additional details on setting up and installing the weighted exc
 # Visualization
 
 ### Debian and Ubuntu Linux:
+
 1. Install NodeJS and NPM with apt-get:
+
         sudo apt-get install nodejs npm
-2. Avoid the `/usr/bin/env: node: No such file or directory error` on some Linux distributions:   
-        sudo ln -s /usr/bin/nodejs /usr/bin/node 
+
+2. Avoid the `/usr/bin/env: node: No such file or directory error` on some Linux distributions:
+
+        sudo ln -s /usr/bin/nodejs /usr/bin/node
+
 3. Install Bower with NPM:
+
         sudo npm install -g bower
 
 ***
