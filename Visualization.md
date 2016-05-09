@@ -44,4 +44,4 @@ Then point your browser to `http://localhost:8000`. There are two key features o
 2. Click on a row in the table to view the corresponding rows in the mutation matrix _A_ and the mutation probability matrix _P_. ![Example matrices](http://compbio-research.cs.brown.edu/projects/weighted-exclusivity-test/assets/example-viz-matrices.png)
 
 ***
-_Last modified: 3:17 PM Saturday, May 7, 2016 (EDT)_
+_Last modified: 9:46 PM Monday, May 9, 2016 (EDT)_
