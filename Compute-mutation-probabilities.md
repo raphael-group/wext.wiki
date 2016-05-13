@@ -1,4 +1,4 @@
-The `compute_mutation_probabilities.py` script permutes the mutation data and also generates the per gene, per sample mutation probabilities. You can choose to output just the mutation probabilities (`--weights_file`), the permuted matrices (in `--permutation_directory`), or both.## 
+The weighted exclusivity test requires per gene, per patient/sample mutation probabilities as input. We estimate these probabilities directly from permutations of the mutation matrix A where we fix both the row sums (i.e. gene mutation frequencies) and column sums (i.e. patient mutation frequencies). To do so, we use the script `compute_mutation_probabilities.py`, whose arguments we describe in detail here. You can choose to output just the mutation probabilities (`--weights_file`), the permuted matrices (in `--permutation_directory`), or both.
 
 ### Arguments ###
 
@@ -13,4 +13,4 @@ The `compute_mutation_probabilities.py` script permutes the mutation data and al
 | -v/--verbose                  | False (0)               | Choices: 0, 1, 2, 3, 4, 5. Higher values correspond to more verbose output. |
 
 ***
-_Last modified: 3:07 PM Friday, May 13, 2016 (EDT)_
+_Last modified: 3:09 PM Friday, May 13, 2016 (EDT)_
