@@ -1,1 +1,1 @@
-Welcome to the Weighted Exclusivity Test wiki!
+Welcome to the Weighted Exclusivity Test wiki! We use the wiki to store additional documentation for setup and usage instructions. Please see the links on the sidebar on the right.
