@@ -1,7 +1,5 @@
 Here we provide additional details on setting up and installing the weighted exclusivity test on different platforms.
 
-# Weighted exclusivity test
-
 # Visualization
 
 ### Debian and Ubuntu Linux:
