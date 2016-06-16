@@ -4,7 +4,7 @@ Follow the links below to view documentation on each of the scripts for running 
 
 * [Process mutations (`process_mutations.py`)](https://github.com/raphael-group/wext/wiki/Process-mutations)
 * [Permute mutation data and compute mutation probabilities (`compute_mutation_probabilities.py`)](https://github.com/raphael-group/wext/wiki/Compute-mutation-probabilities)
-* [Compute exclusivity (`find_exclusive_sets.py`)](https://github.com/raphael-group/wext/wiki/Compute-exclusivity)
+* [Find exclusive sets (`find_exclusive_sets.py`)](https://github.com/raphael-group/wext/wiki/Compute-exclusivity)
 
 ### API for exclusivity tests ###
 
@@ -63,4 +63,4 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
 
 
 ***
-_Last modified: 3:04 PM Friday, May 13, 2016 (EDT)_
+_Last modified: 2:19 PM Thursday, June 16, 2016 (EDT)_
