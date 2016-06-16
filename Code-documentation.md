@@ -43,7 +43,7 @@ The `re_test` computes the _p_-value exactly (with CoMEt's tail enumeration proc
 In this code example, we compute the weighted (WExT) and unweighted (CoMEt) tests directly.
 
     # Load required modules
-    from wext import wr_test, re_test, SADDLEPOINT, EXACT
+    from wext import wre_test, re_test, SADDLEPOINT, EXACT
     import numpy as np
 
     # Hard-code data and generate random mutation probabilities
