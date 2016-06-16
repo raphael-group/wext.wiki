@@ -1,1 +1,1 @@
-Welcome to the Weighted Exclusivity Test wiki! We use the wiki to store additional documentation for setup and usage instructions. Please see the links on the sidebar on the right.
+Welcome to the Weighted Exclusivity Test (WExT) wiki! We use the wiki to store additional documentation for setup and usage instructions. Please see the links on the sidebar on the right to navigate to the documentation.
