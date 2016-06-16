@@ -17,4 +17,4 @@ Here we provide additional details on setting up and installing the weighted exc
         sudo npm install -g bower
 
 ***
-_Last modified: 9:48 PM Monday, May 9, 2016 (EDT)_
+_Last modified: 2:19 PM Thursday, June 16, 2016 (EDT)_
