@@ -1,20 +1,20 @@
 ### Scripts ###
 
-Follow the links below to view documentation on each of the scripts for running the weighted exclusivity test.
+Follow the links below to view documentation on each of the scripts for running WExT.
 
-* [Process mutations (`process_mutations.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Process-mutations)
-* [Permute mutation data and compute mutation probabilities (`compute_mutation_probabilities.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-mutation-probabilities)
-* [Compute exclusivity (`compute_exclusivity.py`)](https://github.com/raphael-group/weighted-exclusivity-test/wiki/Compute-exclusivity)
+* [Process mutations (`process_mutations.py`)](https://github.com/raphael-group/wext/wiki/Process-mutations)
+* [Permute mutation data and compute mutation probabilities (`compute_mutation_probabilities.py`)](https://github.com/raphael-group/wext/wiki/Compute-mutation-probabilities)
+* [Compute exclusivity (`find_exclusive_sets.py`)](https://github.com/raphael-group/wext/wiki/Compute-exclusivity)
 
 ### API for exclusivity tests ###
 
-We strive to make it easy to compute the weighted (WExT) or unweighted (CoMEt) test in your own Python scripts. We provide documentation of the interface for computing the weighted or unweighted test, as well as an example, below.
+We strive to make it easy to compute the _weighted-row exclusivity (WR-exclusivity) test_ with WExT, or the _row-exclusivity (RE-exclusivity)_ test with CoMEt in your own Python scripts. We provide documentation of the interface for computing the WR-exclusivity or RE-exclusivity tests, as well as an example, below.
 
-#### Weighted test (WExT) ####
+#### WR-exclusivity test with WExT ####
 
-The `weighted_test` computes the saddlepoint approximation or the exact _p_-value of WExT.
+WExT's `wre_test` computes the  WR-exclusivity _p_-value exactly or with the saddlepoint approximation.
 
-    weighted_test(t, x, p, method=EXACT, verbose=0)
+    wre_test(t, x, p, method=EXACT, verbose=0)
 
 | **Parameter** | **Required (Default)**  | **Description**                                           | 
 | ------------- | ----------------------- | --------------------------------------------------------- |
@@ -24,11 +24,11 @@ The `weighted_test` computes the saddlepoint approximation or the exact _p_-valu
 | method        | False (`EXACT`)         | The method (`EXACT` or `SADDLEPOINT`) used to compute the _p_-value. |
 | verbose       | False (`0`)             | Flag verbose output.                                     |
 
-#### Unweighted test (CoMEt) ####
+#### RE-exclusivity test with WExT ####
 
-The `unweighted_test` computes the saddlepoint approximation or the exact _p_-value of CoMEt.
+The `re_test` computes the _p_-value exactly (with CoMEt's tail enumeration procedure) or with the saddlepoint approximation.
 
-    unweighted_test(t, x, tbl, method=EXACT, tail=ONE_GREATER, check=True, verbose=0)
+    re_test(t, x, tbl, method=EXACT, verbose=0)
 
 | **Parameter** | **Required (Default)**  | **Description**                                                      | 
 | ------------- | ----------------------- | -------------------------------------------------------------------- |
@@ -43,7 +43,7 @@ The `unweighted_test` computes the saddlepoint approximation or the exact _p_-va
 In this code example, we compute the weighted (WExT) and unweighted (CoMEt) tests directly.
 
     # Load required modules
-    from weighted_exclusivity_test import weighted_test, unweighted_test, SADDLEPOINT, EXACT
+    from wext import wr_test, re_test, SADDLEPOINT, EXACT
     import numpy as np
 
     # Hard-code data and generate random mutation probabilities
@@ -55,11 +55,11 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
     P   = np.random.rand((k, N))
     
     # Compute the saddlepoint approximation of WExT
-    weighted_test( T, X, P, method=EXACT )
+    wre_test( T, X, P, method=EXACT )
 
     # Compute the exact and saddlepoint approximation of CoMEt 
-    unweighted_test( T, X, tbl, method=SADDLEPOINT )
-    unweighted_test( T, X, tbl, method=EXACT )
+    re_test( T, X, tbl, method=SADDLEPOINT )
+    re_test( T, X, tbl, method=EXACT )
 
 
 ***
