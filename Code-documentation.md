@@ -52,10 +52,11 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
     T   = 54
     X   = [ 29, 26, 19 ]
     tbl = [ 35, 22, 17, 5, 15, 0, 2, 2 ]
-    P   = np.random.rand((k, N))
+    P   = np.random.rand(k, N)
     
     # Compute the saddlepoint approximation of WExT
     wre_test( T, X, P, method=EXACT )
+    wre_test( T, X, P, method=SADDLEPOINT )
 
     # Compute the exact and saddlepoint approximation of CoMEt 
     re_test( T, X, tbl, method=SADDLEPOINT )
