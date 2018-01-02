@@ -79,4 +79,4 @@ In this code example, we compute the weighted (WExT) and unweighted (CoMEt) test
 
 
 ***
-_Last modified: 2:32 PM Thursday, June 16, 2016 (EDT)_
+_Last modified: 1:43 PM Tuesday, Jan 2, 2017 (EST)_

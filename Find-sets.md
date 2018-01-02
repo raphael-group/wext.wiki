@@ -34,4 +34,4 @@ The `find_sets.py` script requires several arguments:
 | -v/--verbose         | False (0)                 | Choices: 0, 1, 2, 3, 4, 5. Higher values correspond to more verbose output. |
 
 ***
-_Last modified: 20:45 PM Wednesday, November 1, 2017 (EDT)_
+_Last modified: 1:43 PM Tuesday, Jan 2, 2017 (EST)_
